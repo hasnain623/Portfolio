@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My Portfolio </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <h1 class="logo">Hasnain.</h1>
+                <ul id="side-menu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#mywork">Project</a></li>
+                    <li><a href="#" id="service">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark"></i>
+                </ul>
+                <i class="fa-solid fa-bars"></i>
+
+            </nav>
+            <div class="header-text">
+                <p>Web Devloper</p>
+                <h1>Hi,i'm <span>Hasnain</span><br>From TIT Collage Bhopal</h1>
+            </div>
+        </div>
+    </div> 
+    <!---------------------------About----------------------------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/img-Photoroom.png" id="about-img">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="about-title">About Me</h1>
+                    <br>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente, sint! Asperiores, dolor nihil ex laborum debitis labore assumenda enim odio itaque! Eligendi rem officiis modi illo vitae eos exercitationem unde.
+                        Consequatur fugit itaque aut dignissimos repellendus vero hic dicta earum recusandae voluptas illo exercitationem corrupti, porro nostrum veniam quis voluptatum eveniet, sint quae nihil, cum accusamus doloremque a! Harum, veniam!
+                        Cumque tempora fugit dignissimos dolorem ipsa ut quae deleniti maiores, quasi fugiat totam ullam harum veritatis eos laborum minus perferendis dolorum. Fugiat, debitis consequuntur. Expedita dolorum facere vitae quos quibusdam.
+                    </p>
+                    <div class="tab-title">
+                        <div class="tab-link active-link" onclick="opentab('skill')">Skills</div>
+                        <div class="tab-link" onclick="opentab('education')">Education</div>
+                        <div class="tab-link" onclick="opentab('achivement')">Achivement</div>
+                    </div>
+                    <div class="tab-contents active-tab" id="skill">
+                        <ul>
+                            <li><span>Web Development</span><br> Full Stack Web Developer</li>
+                            <li><span>DSA</span><br> DSA With Java</li>
+                        </ul>
+                    </div>
+                     <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2023-2027 - B-tech</span><br> Technocrats Institute Of Technology (Bhopal)</li> 
+                            <li><span>2023 - <i>12 <sup>th</sup></i></span><br> High School Rauta</li>
+                            <li><span>2020 - <i>10 <sup>th</sup></i></span><br> High School Amour (Bihar) </li>
+                        </ul>
+                    </div>
+                     <div class="tab-contents " id="achivement">
+                        <ul>
+                            <li><span>Certificate</span><br> Full Stack Web Developer (From- Apna Collage)</li>
+                            <li><span>Certificate</span><br> DSA With Java(From- Apna Collage)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---------------------------- My work ------------------------->
+    <div id="mywork">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="/images/mini.png" id="work-img">
+                    <div class="layer">
+                        <h3>Mini Project</h3>
+                        <p>My First mini project using html<br>And css it's focus only build <br>Design and practice htm and css </p>
+                        <a href="https://hasnain623.github.io/photography/"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="/images/simon says game2.png" id="work-img" >
+                    <div class="layer">
+                        <h3>Simon Says Game</h3>
+                        <p>Developed an interactive memory<br>After the classic "Simon Says."<br>The Game Challenges user to<br>Replicate increasingly complex sequences of color</p>
+                        <a href="https://hasnain623.github.io/simonsaysgame/"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="/images/spotify dow img2.png" id="work-img">
+                    <div class="layer">
+                        <h3>Spotify Clone</h3>
+                        <p>My First project using html and <br>CSS it's focus only build design <br>And practice htm and css </p>
+                        <a href="https://hasnain623.github.io/photography/"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn-see">See more</a>
+        </div>
+    </div>
+    <!---------------------------- contact ------------------------->
+    <div id="contact">
+        <div class="container">
+            <div class="raw">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                        <p><i class="fa-solid fa-paper-plane"></i>mh2138729@gmail.com</p>
+                        <p><i class="fa-solid fa-square-phone"></i>9304329248</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://x.com/MdHasnain282835"><i class="fa-brands fa-square-twitter"></i></a>
+                        <a href="https://www.instagram.com/md_hasnain_012/"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/md-hasnain-92baba337/"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/img.jpg" download class="btn-see btn-see2" >Download Resume</a>
+                </div>
+                <div class="contact-right">
+                    <form  action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="f85dac1c-a746-4332-a5b9-b35583ebf095">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="text" name="email" placeholder="Your Email" required>
+                        <textarea name="massage" rows="6" placeholder="Your Massage"></textarea>
+                        <button type="submit" class="btn-cont">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright <i class="fa-regular fa-copyright"></i> Hasnain. Made With <i class="fa-solid fa-heart" style="color: #ff004f;"></i> by Easy Tutorial</p>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
